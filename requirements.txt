@@ -1,0 +1,9 @@
+
+torch
+transformers
+fastapi
+uvicorn
+streamlit
+requests
+pytest
+httpx

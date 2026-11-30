@@ -1,0 +1,19 @@
+
+# Environnement Python
+.venv/
+venv/
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configuration et secrets
+.env
+.streamlit/secrets.toml
+
+# Configuration de l'éditeur
+.vscode/
+
+# Modèles téléchargés et fichiers volumineux
+models/
